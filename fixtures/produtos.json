@@ -1,0 +1,359 @@
+[
+  {
+    "name": "Notebook Pro 15",
+    "description": "Notebook para uso profissional",
+    "categoryId": 2,
+    "price": 4599.90,
+    "stock": 100
+  },
+  {
+    "name": "Mouse Gamer RGB",
+    "description": "Mouse gamer com iluminação RGB e alta precisão",
+    "categoryId": 3,
+    "price": 189.90,
+    "stock": 150
+  },
+  {
+    "name": "Teclado Mecânico",
+    "description": "Teclado mecânico com switches azuis",
+    "categoryId": 3,
+    "price": 349.90,
+    "stock": 80
+  },
+  {
+    "name": "Monitor UltraWide 29",
+    "description": "Monitor ultrawide para produtividade e entretenimento",
+    "categoryId": 2,
+    "price": 1299.90,
+    "stock": 45
+  },
+  {
+    "name": "Headset Bluetooth",
+    "description": "Headset sem fio com cancelamento de ruído",
+    "categoryId": 3,
+    "price": 279.90,
+    "stock": 120
+  },
+  {
+    "name": "Smartphone Galaxy X",
+    "description": "Smartphone com tela AMOLED e câmera de alta resolução",
+    "categoryId": 1,
+    "price": 2899.90,
+    "stock": 60
+  },
+  {
+    "name": "Tablet Pro 11",
+    "description": "Tablet para trabalho, estudos e entretenimento",
+    "categoryId": 1,
+    "price": 2199.90,
+    "stock": 35
+  },
+  {
+    "name": "Smartwatch Sport",
+    "description": "Relógio inteligente com monitoramento de atividades",
+    "categoryId": 1,
+    "price": 599.90,
+    "stock": 90
+  },
+  {
+    "name": "Webcam Full HD",
+    "description": "Webcam com resolução Full HD para videoconferências",
+    "categoryId": 3,
+    "price": 229.90,
+    "stock": 70
+  },
+  {
+    "name": "Impressora Multifuncional",
+    "description": "Impressora com funções de impressão, cópia e digitalização",
+    "categoryId": 2,
+    "price": 799.90,
+    "stock": 40
+  },
+  {
+    "name": "Cadeira Gamer",
+    "description": "Cadeira ergonômica para longas sessões de uso",
+    "categoryId": 4,
+    "price": 1199.90,
+    "stock": 25
+  },
+  {
+    "name": "Mesa para Escritório",
+    "description": "Mesa de escritório com estrutura reforçada",
+    "categoryId": 4,
+    "price": 649.90,
+    "stock": 30
+  },
+  {
+    "name": "Luminária LED",
+    "description": "Luminária de mesa com iluminação ajustável",
+    "categoryId": 4,
+    "price": 89.90,
+    "stock": 110
+  },
+  {
+    "name": "HD Externo 2TB",
+    "description": "Dispositivo portátil para armazenamento de arquivos",
+    "categoryId": 3,
+    "price": 499.90,
+    "stock": 55
+  },
+  {
+    "name": "SSD NVMe 1TB",
+    "description": "Unidade de armazenamento SSD de alta velocidade",
+    "categoryId": 3,
+    "price": 579.90,
+    "stock": 65
+  },
+  {
+    "name": "Memória RAM 16GB",
+    "description": "Memória RAM DDR4 para computadores",
+    "categoryId": 3,
+    "price": 289.90,
+    "stock": 75
+  },
+  {
+    "name": "Placa de Vídeo RTX",
+    "description": "Placa de vídeo para jogos e aplicações gráficas",
+    "categoryId": 3,
+    "price": 3299.90,
+    "stock": 20
+  },
+  {
+    "name": "Processador Ryzen 7",
+    "description": "Processador de alto desempenho para computadores",
+    "categoryId": 3,
+    "price": 1899.90,
+    "stock": 28
+  },
+  {
+    "name": "Fonte 750W",
+    "description": "Fonte de alimentação para computadores",
+    "categoryId": 3,
+    "price": 459.90,
+    "stock": 50
+  },
+  {
+    "name": "Gabinete Gamer",
+    "description": "Gabinete com lateral de vidro e iluminação RGB",
+    "categoryId": 3,
+    "price": 399.90,
+    "stock": 42
+  },
+  {
+    "name": "Smart TV 55",
+    "description": "Televisor 4K com acesso a aplicativos de streaming",
+    "categoryId": 5,
+    "price": 2799.90,
+    "stock": 32
+  },
+  {
+    "name": "Soundbar Dolby",
+    "description": "Sistema de áudio para televisão com som imersivo",
+    "categoryId": 5,
+    "price": 899.90,
+    "stock": 38
+  },
+  {
+    "name": "Caixa de Som Bluetooth",
+    "description": "Caixa de som portátil com conexão Bluetooth",
+    "categoryId": 5,
+    "price": 199.90,
+    "stock": 95
+  },
+  {
+    "name": "Microfone Condensador",
+    "description": "Microfone para gravações e transmissões ao vivo",
+    "categoryId": 5,
+    "price": 549.90,
+    "stock": 27
+  },
+  {
+    "name": "Câmera Digital",
+    "description": "Câmera digital para fotografia profissional",
+    "categoryId": 5,
+    "price": 3499.90,
+    "stock": 15
+  },
+  {
+    "name": "Lente 50mm",
+    "description": "Lente para fotografia com abertura ampla",
+    "categoryId": 5,
+    "price": 1299.90,
+    "stock": 18
+  },
+  {
+    "name": "Tripé Profissional",
+    "description": "Tripé ajustável para câmeras e equipamentos",
+    "categoryId": 5,
+    "price": 179.90,
+    "stock": 60
+  },
+  {
+    "name": "Carregador Turbo",
+    "description": "Carregador rápido com conexão USB-C",
+    "categoryId": 1,
+    "price": 99.90,
+    "stock": 200
+  },
+  {
+    "name": "Power Bank 20000mAh",
+    "description": "Bateria portátil para carregar dispositivos móveis",
+    "categoryId": 1,
+    "price": 159.90,
+    "stock": 130
+  },
+  {
+    "name": "Cabo USB-C",
+    "description": "Cabo USB-C para carregamento e transferência de dados",
+    "categoryId": 1,
+    "price": 39.90,
+    "stock": 250
+  },
+  {
+    "name": "Fone de Ouvido TWS",
+    "description": "Fone de ouvido sem fio com estojo de carregamento",
+    "categoryId": 1,
+    "price": 249.90,
+    "stock": 85
+  },
+  {
+    "name": "Roteador Wi-Fi 6",
+    "description": "Roteador com tecnologia Wi-Fi 6 para conexões rápidas",
+    "categoryId": 3,
+    "price": 499.90,
+    "stock": 48
+  },
+  {
+    "name": "Switch de Rede 8 Portas",
+    "description": "Switch de rede para conexão de dispositivos cabeados",
+    "categoryId": 3,
+    "price": 219.90,
+    "stock": 33
+  },
+  {
+    "name": "Adaptador Bluetooth USB",
+    "description": "Adaptador para adicionar conectividade Bluetooth ao computador",
+    "categoryId": 3,
+    "price": 49.90,
+    "stock": 140
+  },
+  {
+    "name": "Controle Gamer Wireless",
+    "description": "Controle sem fio compatível com computadores e consoles",
+    "categoryId": 6,
+    "price": 299.90,
+    "stock": 72
+  },
+  {
+    "name": "Console PlayBox",
+    "description": "Console de videogame para entretenimento doméstico",
+    "categoryId": 6,
+    "price": 3999.90,
+    "stock": 12
+  },
+  {
+    "name": "Jogo de Aventura",
+    "description": "Jogo eletrônico de aventura e exploração",
+    "categoryId": 6,
+    "price": 249.90,
+    "stock": 44
+  },
+  {
+    "name": "Volante Simulador",
+    "description": "Volante com pedais para jogos de corrida",
+    "categoryId": 6,
+    "price": 1499.90,
+    "stock": 10
+  },
+  {
+    "name": "Mochila para Notebook",
+    "description": "Mochila resistente com compartimento acolchoado",
+    "categoryId": 7,
+    "price": 189.90,
+    "stock": 65
+  },
+  {
+    "name": "Suporte para Notebook",
+    "description": "Suporte ergonômico ajustável para notebooks",
+    "categoryId": 7,
+    "price": 119.90,
+    "stock": 100
+  },
+  {
+    "name": "Óculos de Realidade Virtual",
+    "description": "Dispositivo de realidade virtual para experiências imersivas",
+    "categoryId": 6,
+    "price": 2299.90,
+    "stock": 14
+  },
+  {
+    "name": "Projetor Full HD",
+    "description": "Projetor para apresentações e entretenimento",
+    "categoryId": 5,
+    "price": 1899.90,
+    "stock": 22
+  },
+  {
+    "name": "Leitor de Código de Barras",
+    "description": "Leitor óptico para identificação de produtos",
+    "categoryId": 8,
+    "price": 259.90,
+    "stock": 36
+  },
+  {
+    "name": "Nobreak 1200VA",
+    "description": "Equipamento de proteção contra oscilações de energia",
+    "categoryId": 3,
+    "price": 749.90,
+    "stock": 19
+  },
+  {
+    "name": "Filtro de Linha",
+    "description": "Filtro de linha com proteção contra surtos elétricos",
+    "categoryId": 3,
+    "price": 69.90,
+    "stock": 160
+  },
+  {
+    "name": "Tablet Infantil",
+    "description": "Tablet desenvolvido para uso infantil e educacional",
+    "categoryId": 1,
+    "price": 699.90,
+    "stock": 26
+  },
+  {
+    "name": "Kindle Digital",
+    "description": "Leitor digital de livros com tela antirreflexo",
+    "categoryId": 1,
+    "price": 649.90,
+    "stock": 31
+  },
+  {
+    "name": "Ventilador de Mesa",
+    "description": "Ventilador compacto com velocidades ajustáveis",
+    "categoryId": 4,
+    "price": 149.90,
+    "stock": 58
+  },
+  {
+    "name": "Cafeteira Elétrica",
+    "description": "Cafeteira elétrica para preparo de café",
+    "categoryId": 4,
+    "price": 229.90,
+    "stock": 41
+  },
+  {
+    "name": "Aspirador Robô",
+    "description": "Aspirador automático para limpeza de ambientes",
+    "categoryId": 4,
+    "price": 1599.90,
+    "stock": 16
+  },
+  {
+    "name": "Purificador de Ar",
+    "description": "Purificador de ar com sistema de filtragem",
+    "categoryId": 4,
+    "price": 899.90,
+    "stock": 23
+  }
+]

@@ -2,7 +2,7 @@
 
 ## 1. Sobre o projeto
 
-Este projeto foi desenvolvido como atividade prática de testes de performance utilizando o K6 e a API E-commerce Performance Lab, disponibilizada pelo professor.
+Este projeto foi desenvolvido como atividade prática de testes de performance utilizando o K6 e a API E-commerce Performance Lab, disponibilizada pelo professor: https://github.com/tiagotaq/ecommerce_performance_lab_api
 
 O objetivo é aplicar diferentes conceitos de testes de performance, simulando acessos simultâneos à API e avaliando o comportamento das operações de listagem e criação de produtos.
 
